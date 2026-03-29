@@ -1,18 +1,18 @@
 
 # 🌐 Static Website Hosting — AWS S3 + CloudFront CDN  
 
-`https://img.shields.io/badge/AWS-S3-orange?logo=amazon-aws`  
-`https://img.shields.io/badge/CloudFront-CDN-blue?logo=amazon-aws`  
-`https://img.shields.io/badge/Route_53-DNS-purple?logo=amazon-aws`  
-`https://img.shields.io/badge/IAM-Security-green?logo=amazon-aws`  
-`https://img.shields.io/badge/build-passing-brightgreen`  
-`https://img.shields.io/badge/HTML-5-red?logo=html5`  
-`https://img.shields.io/badge/CSS-3-blue?logo=css3`  
-`https://img.shields.io/badge/JavaScript-ES6-yellow?logo=javascript`  
+![AWS S3](https://img.shields.io/badge/AWS-S3-orange?logo=amazon-aws)
+![CloudFront](https://img.shields.io/badge/CloudFront-CDN-blue?logo=amazon-aws)
+![Route53](https://img.shields.io/badge/Route_53-DNS-purple?logo=amazon-aws)
+![IAM](https://img.shields.io/badge/IAM-Security-green?logo=amazon-aws)
+![Build](https://img.shields.io/badge/build-passing-brightgreen)
+![HTML5](https://img.shields.io/badge/HTML-5-red?logo=html5)
+![CSS3](https://img.shields.io/badge/CSS-3-blue?logo=css3)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow?logo=javascript) 
 
 A **production-ready static website** deployed on **Amazon S3** and distributed globally via **CloudFront CDN** — achieving low-latency access across regions with secure IAM-controlled access and a custom domain via Route 53.  
 
----
+
 
 ## 🏗️ Architecture  
 
@@ -31,7 +31,7 @@ flowchart TD
 | **IAM**       | Access control & bucket permissions          |
 | **Route 53**  | Custom domain DNS management                 |
 
----
+
 
 ## 📊 Key Metrics  
 
@@ -39,7 +39,7 @@ flowchart TD
 - 🌍 Global CDN edge coverage across regions  
 - 🔒 HTTPS enabled — secure by default  
 
----
+
 
 ## ✨ Features  
 
@@ -49,7 +49,7 @@ flowchart TD
 - Custom domain management using **Route 53** with HTTPS enabled  
 - Low-latency access across multiple geographic regions  
 
----
+
 
 ## ☁️ AWS Services Used  
 
@@ -58,7 +58,7 @@ flowchart TD
 - **IAM** — access control and secure bucket policies  
 - **Route 53** — custom domain DNS management  
 
----
+
 
 ## 🚀 Setup & Deployment Steps  
 
@@ -82,7 +82,7 @@ flowchart TD
 **Step 5 — Set IAM policies**  
 - Apply least-privilege IAM policies to restrict bucket access to CloudFront only  
 
----
+
 
 ## 📂 Project Structure  
 
@@ -94,7 +94,7 @@ static-website/
 └── README.md           # Project documentation
 ```
 
----
+
 
 ## 📚 What I Learned  
 
